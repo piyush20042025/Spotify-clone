@@ -1,0 +1,701 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify</title>
+    <link rel="stylesheet" href="./css/bootstrap.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="./css/style.css">
+    <link href="./images/favicon.png" rel="icon"/>
+    
+</head>
+
+<body>
+    <div class="container-fluid">
+        <!-- nav start -->
+        <div class="row bg-dark">
+            <div class="col-sm-1 d-flex justify-content-around my-3 text-light">
+                <i class="fa-brands fa-spotify fs-3"></i>
+                <i class="fa-solid fa-house fs-3"></i>
+            </div>
+            <div class="col-sm-3 mt-3">
+                <div class="input-group mb-3">
+                    <span class="input-group-text"><i class="fa-solid fa-magnifying-glass"></i></span>
+                    <input type="text" class="form-control" aria-label="Amount (to the nearest dollar)"
+                        placeholder="What do you want to play mt-2">
+                    <span class="input-group-text"><i class="fa-solid fa-window-restore"></i></span>
+                </div>
+            </div>
+            <div class="col-sm-2"></div>
+            <div class="col-sm-6 text-light nav mt-3 d-flex justify-content-around mx-auto align-items-center">
+
+                <small> <a href="#" class="text-decoration-none">Premium</a> </small>
+                <small> <a href="#" class="text-decoration-none">Support</a> </small>
+                <small> <a href="#" class="text-decoration-none">Download</a> </small> |
+                <small> <a href="#" class="text-decoration-none"><i class="fa-regular fa-circle-down"></i> Instal
+                        App</a> </small>
+                <small> <a href="./signup.html" class="text-decoration-none">Sing up</a> </small>
+                <button type="button" class="btn btn-light rounded-pill px-4 py-2 mb-1">
+                    <a href="./login.html" class="text-decoration-none" style="color: black;">Log in</a></button>
+
+            </div>
+        </div>
+        <!-- nav start -->
+
+
+        <!-- main part start -->
+        <div class="row bg-dark">
+            <!-- left part start -->
+            <div class="col-sm-3 bg-lightblack left">
+                <div class="row text-light my-3">
+                    <div class="col-sm-10">
+                        <p class=" fs-5 fw-semibold">Your Library</p>
+                    </div>
+                    <div class="col-sm-2">
+                        <button type="button" class="btn btn-outline-light px-2 py-0">+</button>
+                    </div>
+                </div>
+
+                <div class="row scroll">
+                    <div class="col-sm-12 text-light">
+
+                        <div class="card">
+                            <h6 class="fw-bold">Create your first play mt-2list</h6>
+                            <p class="text-muted">It’s easy, we’ll help you</p>
+                            <button class="btn btn-custom">Create play mt-2list</button>
+                        </div>
+
+                        <div class="card">
+                            <h6 class="fw-bold">Let’s find some podcasts to follow</h6>
+                            <p class="text-muted">We’ll keep you updated on new episodes</p>
+                            <button class="btn btn-custom">Browse podcasts</button>
+                        </div>
+
+                        <div class="card">
+                            <h6 class="fw-bold">Create your first play mt-2list</h6>
+                            <p class="text-muted">It’s easy, we’ll help you</p>
+                            <button class="btn btn-custom">Create play mt-2list</button>
+                        </div>
+
+                        <div class="card">
+                            <h6 class="fw-bold">Let’s find some podcasts to follow</h6>
+                            <p class="text-muted">We’ll keep you updated on new episodes</p>
+                            <button class="btn btn-custom">Browse podcasts</button>
+                        </div>
+                        <div class="card">
+                            <h6 class="fw-bold">Create your first play mt-2list</h6>
+                            <p class="text-muted">It’s easy, we’ll help you</p>
+                            <button class="btn btn-custom">Create play mt-2list</button>
+                        </div>
+
+                        <div class="card">
+                            <h6 class="fw-bold">Let’s find some podcasts to follow</h6>
+                            <p class="text-muted">We’ll keep you updated on new episodes</p>
+                            <button class="btn btn-custom">Browse podcasts</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-sm-12 links mt-4">
+                        <small> <a href="#">Legal</a> </small>
+                        <small> <a href="#">Safety & Privacy Center</a> </small>
+                        <small> <a href="#">Privacy Policy</a> </small> <br>
+                        <small> <a href="#">Cookies</a> </small>
+                        <small> <a href="#">About Ads</a> </small>
+                        <small> <a href="#">Accessibility</a> </small> <br>
+                        <small> <a href="#">Cookies</a> </small>
+                    </div>
+                </div>
+
+                <div class="row my-4">
+                    <div class="col-sm-11 mx-auto">
+                        <button type="button" class="btn btn-outline-light rounded-pill px-4">
+                            🌐 English</button>
+                    </div>
+                </div>
+            </div>
+            <!-- left part end -->
+            <!-- right part start -->
+            <div class="col-sm-9 right">
+                <div class="card">
+                    <!-- trending song start -->
+                    <div class="d-flex justify-content-between align-items-center mb-2">
+                        <h4 class="section-title"><a href="#">Trending songs</a></h4>
+                        <span class="show-all"><a href="#">Show all</a></span>
+                    </div>
+                    <!-- songs card start -->
+                    <swiper-container class="mySwiper" slides-per-view="6" space-between="30" free-mode="true"
+                        navigation>
+                        <swiper-slide>
+                            <div class="swiper-slide" style="width: 160px;">
+                                <img src="./images/t1..jpeg" alt="">
+                                <div class="box">
+                                    <i class="fa fa-play mt-2"></i>
+                                </div>
+                                <div class="song-title">Rahein Na Rahein Hum - From “Thamma”</div>
+                                <div class="song-subtitle">Sachin-Jigar, Soumyadeep...</div>
+                            </div>
+                        </swiper-slide>
+                        <swiper-slide>
+                            <div class="swiper-slide" style="width: 160px;">
+                                <img src="./images/t2.jpeg" alt="">
+                                <div class="box">
+                                    <i class="fa fa-play mt-2"></i>
+                                </div>
+                                <div class="song-title">Rahein Na Rahein Hum - From “Thamma”</div>
+                                <div class="song-subtitle">Sachin-Jigar, Soumyadeep...</div>
+                            </div>
+                        </swiper-slide>
+                        <swiper-slide>
+                            <div class="swiper-slide" style="width: 160px;">
+                                <img src="./images/t3.jpeg" alt="">
+                                <div class="box">
+                                    <i class="fa fa-play mt-2"></i>
+                                </div>
+                                <div class="song-title">Rahein Na Rahein Hum - From “Thamma”</div>
+                                <div class="song-subtitle">Sachin-Jigar, Soumyadeep...</div>
+                            </div>
+                        </swiper-slide>
+                        <swiper-slide>
+                            <div class="swiper-slide" style="width: 160px;">
+                                <img src="./images/t4.jpeg" alt="">
+                                <div class="box">
+                                    <i class="fa fa-play mt-2"></i>
+                                </div>
+                                <div class="song-title">Rahein Na Rahein Hum - From “Thamma”</div>
+                                <div class="song-subtitle">Sachin-Jigar, Soumyadeep...</div>
+                            </div>
+                        </swiper-slide>
+                        <swiper-slide>
+                            <div class="swiper-slide" style="width: 160px;">
+                                <img src="./images/t5.jpeg" alt="">
+                                <div class="box">
+                                    <i class="fa fa-play mt-2"></i>
+                                </div>
+                                <div class="song-title">Rahein Na Rahein Hum - From “Thamma”</div>
+                                <div class="song-subtitle">Sachin-Jigar, Soumyadeep...</div>
+                            </div>
+                        </swiper-slide>
+                        <swiper-slide>
+                            <div class="swiper-slide" style="width: 160px;">
+                                <img src="./images/t6.jpeg" alt="">
+                                <div class="box">
+                                    <i class="fa fa-play mt-2"></i>
+                                </div>
+                                <div class="song-title">Rahein Na Rahein Hum - From “Thamma”</div>
+                                <div class="song-subtitle">Sachin-Jigar, Soumyadeep...</div>
+                            </div>
+                        </swiper-slide>
+                        <swiper-slide>
+                            <div class="swiper-slide" style="width: 160px;">
+                                <img src="./images/t7.jpeg" alt="">
+                                <div class="box">
+                                    <i class="fa fa-play mt-2"></i>
+                                </div>
+                                <div class="song-title">Rahein Na Rahein Hum - From “Thamma”</div>
+                                <div class="song-subtitle">Sachin-Jigar, Soumyadeep...</div>
+                            </div>
+                        </swiper-slide>
+                        <swiper-slide>
+                            <div class="swiper-slide" style="width: 160px;">
+                                <img src="./images/t8.jpeg" alt="">
+                                <div class="box">
+                                    <i class="fa fa-play mt-2"></i>
+                                </div>
+                                <div class="song-title">Rahein Na Rahein Hum - From “Thamma”</div>
+                                <div class="song-subtitle">Sachin-Jigar, Soumyadeep...</div>
+                            </div>
+                        </swiper-slide>
+                        <swiper-slide>
+                            <div class="swiper-slide" style="width: 160px;">
+                                <img src="./images/t9.jpeg" alt="">
+                                <div class="box">
+                                    <i class="fa fa-play mt-2"></i>
+                                </div>
+                                <div class="song-title">Rahein Na Rahein Hum - From “Thamma”</div>
+                                <div class="song-subtitle">Sachin-Jigar, Soumyadeep...</div>
+                            </div>
+                        </swiper-slide>
+                        <swiper-slide>
+                            <div class="swiper-slide" style="width: 160px;">
+                                <img src="./images/t10.jpeg" alt="">
+                                <div class="box">
+                                    <i class="fa fa-play mt-2"></i>
+                                </div>
+                                <div class="song-title">Rahein Na Rahein Hum - From “Thamma”</div>
+                                <div class="song-subtitle">Sachin-Jigar, Soumyadeep...</div>
+                            </div>
+                        </swiper-slide>
+                        <swiper-slide>
+                            <div class="swiper-slide" style="width: 160px;">
+                                <img src="./images/t11.jpeg" alt="">
+                                <div class="box">
+                                    <i class="fa fa-play mt-2"></i>
+                                </div>
+                                <div class="song-title">Rahein Na Rahein Hum - From “Thamma”</div>
+                                <div class="song-subtitle">Sachin-Jigar, Soumyadeep...</div>
+                            </div>
+                        </swiper-slide>
+                        <swiper-slide>
+                            <div class="swiper-slide" style="width: 160px;">
+                                <img src="./images/t12.jpeg" alt="">
+                                <div class="box">
+                                    <i class="fa fa-play mt-2"></i>
+                                </div>
+                                <div class="song-title">Rahein Na Rahein Hum - From “Thamma”</div>
+                                <div class="song-subtitle">Sachin-Jigar, Soumyadeep...</div>
+                            </div>
+                        </swiper-slide>
+                        <swiper-slide>
+                            <div class="swiper-slide" style="width: 160px;">
+                                <img src="./images/t13.jpeg" alt="">
+                                <div class="box">
+                                    <i class="fa fa-play mt-2"></i>
+                                </div>
+                                <div class="song-title">Rahein Na Rahein Hum - From “Thamma”</div>
+                                <div class="song-subtitle">Sachin-Jigar, Soumyadeep...</div>
+                            </div>
+                        </swiper-slide>
+                        <swiper-slide>
+                            <div class="swiper-slide" style="width: 160px;">
+                                <img src="./images/t14.jpeg" alt="">
+                                <div class="box">
+                                    <i class="fa fa-play mt-2"></i>
+                                </div>
+                                <div class="song-title">Rahein Na Rahein Hum - From “Thamma”</div>
+                                <div class="song-subtitle">Sachin-Jigar, Soumyadeep...</div>
+                            </div>
+                        </swiper-slide>
+                        <swiper-slide>
+                            <div class="swiper-slide" style="width: 160px;">
+                                <img src="./images/t15.jpeg" alt="">
+                                <div class="box">
+                                    <i class="fa fa-play mt-2"></i>
+                                </div>
+                                <div class="song-title">Rahein Na Rahein Hum - From “Thamma”</div>
+                                <div class="song-subtitle">Sachin-Jigar, Soumyadeep...</div>
+                            </div>
+                        </swiper-slide>
+                        <swiper-slide>
+                            <div class="swiper-slide" style="width: 160px;">
+                                <img src="./images/t16.jpeg" alt="">
+                                <div class="box">
+                                    <i class="fa fa-play mt-2"></i>
+                                </div>
+                                <div class="song-title">Rahein Na Rahein Hum - From “Thamma”</div>
+                                <div class="song-subtitle">Sachin-Jigar, Soumyadeep...</div>
+                            </div>
+                        </swiper-slide>
+                        <swiper-slide>
+                            <div class="swiper-slide" style="width: 160px;">
+                                <img src="./images/t10.jpeg" alt="">
+                                <div class="box">
+                                    <i class="fa fa-play mt-2"></i>
+                                </div>
+                                <div class="song-title">Rahein Na Rahein Hum - From “Thamma”</div>
+                                <div class="song-subtitle">Sachin-Jigar, Soumyadeep...</div>
+                            </div>
+                        </swiper-slide>
+                        <swiper-slide>
+                            <div class="swiper-slide" style="width: 160px;">
+                                <img src="./images/t3.jpeg" alt="">
+                                <div class="box">
+                                    <i class="fa fa-play mt-2"></i>
+                                </div>
+                                <div class="song-title">Rahein Na Rahein Hum - From “Thamma”</div>
+                                <div class="song-subtitle">Sachin-Jigar, Soumyadeep...</div>
+                            </div>
+                        </swiper-slide>
+                    </swiper-container>
+                    <!-- songs card end -->
+                    <!-- trending song end -->
+
+
+
+                    <!-- popular artists start -->
+                    <div class="d-flex justify-content-between align-items-center mt-5 mb-2">
+                        <h4 class="section-title"><a href="#">Popular artists</a></h4>
+                        <span class="show-all"><a href="#">Show all</a></span>
+                    </div>
+
+                    <!--  artists card start-->
+                    <swiper-container class="mySwiper" slides-per-view="5" space-between="30" free-mode="true"
+                        navigation>
+                        <swiper-slide>
+
+                            <div class="swiper-slide">
+                                <img src="./images/a1.jpeg" alt="" class="rounded-circle">
+                                <div class="box me-3">
+                                    <i class="fa fa-play mt-2"></i>
+                                </div>
+                                <div class="song-title">Pritam</div>
+                                <div class="song-subtitle">Artist</div>
+
+                            </div>
+                        </swiper-slide>
+                        <swiper-slide>
+                            <div class="swiper-slide">
+                                <img src="./images/a2.jpeg" alt="" class="rounded-circle">
+                                <div class="box me-3">
+                                    <i class="fa fa-play mt-2"></i>
+                                </div>
+                                <div class="song-title">Pritam</div>
+                                <div class="song-subtitle">Artist</div>
+                            </div>
+                        </swiper-slide>
+                        <swiper-slide>
+                            <div class="swiper-slide">
+                                <img src="./images/a3.jpeg" alt="" class="rounded-circle">
+                                <div class="box me-3">
+                                    <i class="fa fa-play mt-2"></i>
+                                </div>
+                                <div class="song-title">Pritam</div>
+                                <div class="song-subtitle">Artist</div>
+                            </div>
+                        </swiper-slide>
+                        <swiper-slide>
+                            <div class="swiper-slide">
+                                <img src="./images/a4.jpeg" alt="" class="rounded-circle">
+                                <div class="box me-3">
+                                    <i class="fa fa-play mt-2"></i>
+                                </div>
+                                <div class="song-title">Pritam</div>
+                                <div class="song-subtitle">Artist</div>
+                            </div>
+                        </swiper-slide>
+                        <swiper-slide>
+                            <div class="swiper-slide">
+                                <img src="./images/a5.jpeg" alt="" class="rounded-circle">
+                                <div class="box me-3">
+                                    <i class="fa fa-play mt-2"></i>
+                                </div>
+                                <div class="song-title">Pritam</div>
+                                <div class="song-subtitle">Artist</div>
+                            </div>
+                        </swiper-slide>
+                        <swiper-slide>
+                            <div class="swiper-slide">
+                                <img src="./images/a6.jpeg" alt="" class="rounded-circle">
+                                <div class="box me-3">
+                                    <i class="fa fa-play mt-2"></i>
+                                </div>
+                                <div class="song-title">Pritam</div>
+                                <div class="song-subtitle">Artist</div>
+                            </div>
+                        </swiper-slide>
+                        <swiper-slide>
+                            <div class="swiper-slide">
+                                <img src="./images/a7.jpeg" alt="" class="rounded-circle">
+                                <div class="box me-3">
+                                    <i class="fa fa-play mt-2"></i>
+                                </div>
+                                <div class="song-title">Pritam</div>
+                                <div class="song-subtitle">Artist</div>
+                            </div>
+                        </swiper-slide>
+                        <swiper-slide>
+                            <div class="swiper-slide">
+                                <img src="./images/a8.jpeg" alt="" class="rounded-circle">
+                                <div class="box me-3">
+                                    <i class="fa fa-play mt-2"></i>
+                                </div>
+                                <div class="song-title">Pritam</div>
+                                <div class="song-subtitle">Artist</div>
+                            </div>
+                        </swiper-slide>
+                        <swiper-slide>
+                            <div class="swiper-slide">
+                                <img src="./images/a9.jpeg" alt="" class="rounded-circle">
+                                <div class="box me-3">
+                                    <i class="fa fa-play mt-2"></i>
+                                </div>
+                                <div class="song-title">Pritam</div>
+                                <div class="song-subtitle">Artist</div>
+                            </div>
+                        </swiper-slide>
+                        <swiper-slide>
+                            <div class="swiper-slide">
+                                <img src="./images/a10.jpeg" alt="" class="rounded-circle">
+                                <div class="box me-3">
+                                    <i class="fa fa-play mt-2"></i>
+                                </div>
+                                <div class="song-title">Pritam</div>
+                                <div class="song-subtitle">Artist</div>
+                            </div>
+                        </swiper-slide>
+                    </swiper-container>
+                    <!--  artists card end-->
+                    <!-- popular artists end -->
+
+
+                    <!-- Popular albums and singles start -->
+                    <div class="d-flex justify-content-between align-items-center mb-2">
+                        <h4 class="section-title"><a href="#">Popular albums and singles</a></h4>
+                        <span class="show-all"><a href="#">Show all</a></span>
+                    </div>
+                    <!-- songs card start -->
+                    <swiper-container class="mySwiper" slides-per-view="6" space-between="30" free-mode="true"
+                        navigation>
+                        <swiper-slide>
+                            <div class="swiper-slide" style="width: 160px;">
+                                <img src="./images/t1..jpeg" alt="">
+                                <div class="box">
+                                    <i class="fa fa-play mt-2"></i>
+                                </div>
+                                <div class="song-title">Rahein Na Rahein Hum - From “Thamma”</div>
+                                <div class="song-subtitle">Sachin-Jigar, Soumyadeep...</div>
+                            </div>
+                        </swiper-slide>
+                        <swiper-slide>
+                            <div class="swiper-slide" style="width: 160px;">
+                                <img src="./images/t2.jpeg" alt="">
+                                <div class="box">
+                                    <i class="fa fa-play mt-2"></i>
+                                </div>
+                                <div class="song-title">Rahein Na Rahein Hum - From “Thamma”</div>
+                                <div class="song-subtitle">Sachin-Jigar, Soumyadeep...</div>
+                            </div>
+                        </swiper-slide>
+                        <swiper-slide>
+                            <div class="swiper-slide" style="width: 160px;">
+                                <img src="./images/t3.jpeg" alt="">
+                                <div class="box">
+                                    <i class="fa fa-play mt-2"></i>
+                                </div>
+                                <div class="song-title">Rahein Na Rahein Hum - From “Thamma”</div>
+                                <div class="song-subtitle">Sachin-Jigar, Soumyadeep...</div>
+                            </div>
+                        </swiper-slide>
+                        <swiper-slide>
+                            <div class="swiper-slide" style="width: 160px;">
+                                <img src="./images/t4.jpeg" alt="">
+                                <div class="box">
+                                    <i class="fa fa-play mt-2"></i>
+                                </div>
+                                <div class="song-title">Rahein Na Rahein Hum - From “Thamma”</div>
+                                <div class="song-subtitle">Sachin-Jigar, Soumyadeep...</div>
+                            </div>
+                        </swiper-slide>
+                        <swiper-slide>
+                            <div class="swiper-slide" style="width: 160px;">
+                                <img src="./images/t5.jpeg" alt="">
+                                <div class="box">
+                                    <i class="fa fa-play mt-2"></i>
+                                </div>
+                                <div class="song-title">Rahein Na Rahein Hum - From “Thamma”</div>
+                                <div class="song-subtitle">Sachin-Jigar, Soumyadeep...</div>
+                            </div>
+                        </swiper-slide>
+                        <swiper-slide>
+                            <div class="swiper-slide" style="width: 160px;">
+                                <img src="./images/t6.jpeg" alt="">
+                                <div class="box">
+                                    <i class="fa fa-play mt-2"></i>
+                                </div>
+                                <div class="song-title">Rahein Na Rahein Hum - From “Thamma”</div>
+                                <div class="song-subtitle">Sachin-Jigar, Soumyadeep...</div>
+                            </div>
+                        </swiper-slide>
+                        <swiper-slide>
+                            <div class="swiper-slide" style="width: 160px;">
+                                <img src="./images/t7.jpeg" alt="">
+                                <div class="box">
+                                    <i class="fa fa-play mt-2"></i>
+                                </div>
+                                <div class="song-title">Rahein Na Rahein Hum - From “Thamma”</div>
+                                <div class="song-subtitle">Sachin-Jigar, Soumyadeep...</div>
+                            </div>
+                        </swiper-slide>
+                        <swiper-slide>
+                            <div class="swiper-slide" style="width: 160px;">
+                                <img src="./images/t8.jpeg" alt="">
+                                <div class="box">
+                                    <i class="fa fa-play mt-2"></i>
+                                </div>
+                                <div class="song-title">Rahein Na Rahein Hum - From “Thamma”</div>
+                                <div class="song-subtitle">Sachin-Jigar, Soumyadeep...</div>
+                            </div>
+                        </swiper-slide>
+                        <swiper-slide>
+                            <div class="swiper-slide" style="width: 160px;">
+                                <img src="./images/t9.jpeg" alt="">
+                                <div class="box">
+                                    <i class="fa fa-play mt-2"></i>
+                                </div>
+                                <div class="song-title">Rahein Na Rahein Hum - From “Thamma”</div>
+                                <div class="song-subtitle">Sachin-Jigar, Soumyadeep...</div>
+                            </div>
+                        </swiper-slide>
+                        <swiper-slide>
+                            <div class="swiper-slide" style="width: 160px;">
+                                <img src="./images/t10.jpeg" alt="">
+                                <div class="box">
+                                    <i class="fa fa-play mt-2"></i>
+                                </div>
+                                <div class="song-title">Rahein Na Rahein Hum - From “Thamma”</div>
+                                <div class="song-subtitle">Sachin-Jigar, Soumyadeep...</div>
+                            </div>
+                        </swiper-slide>
+                        <swiper-slide>
+                            <div class="swiper-slide" style="width: 160px;">
+                                <img src="./images/t11.jpeg" alt="">
+                                <div class="box">
+                                    <i class="fa fa-play mt-2"></i>
+                                </div>
+                                <div class="song-title">Rahein Na Rahein Hum - From “Thamma”</div>
+                                <div class="song-subtitle">Sachin-Jigar, Soumyadeep...</div>
+                            </div>
+                        </swiper-slide>
+                        <swiper-slide>
+                            <div class="swiper-slide" style="width: 160px;">
+                                <img src="./images/t12.jpeg" alt="">
+                                <div class="box">
+                                    <i class="fa fa-play mt-2"></i>
+                                </div>
+                                <div class="song-title">Rahein Na Rahein Hum - From “Thamma”</div>
+                                <div class="song-subtitle">Sachin-Jigar, Soumyadeep...</div>
+                            </div>
+                        </swiper-slide>
+                        <swiper-slide>
+                            <div class="swiper-slide" style="width: 160px;">
+                                <img src="./images/t13.jpeg" alt="">
+                                <div class="box">
+                                    <i class="fa fa-play mt-2"></i>
+                                </div>
+                                <div class="song-title">Rahein Na Rahein Hum - From “Thamma”</div>
+                                <div class="song-subtitle">Sachin-Jigar, Soumyadeep...</div>
+                            </div>
+                        </swiper-slide>
+                        <swiper-slide>
+                            <div class="swiper-slide" style="width: 160px;">
+                                <img src="./images/t14.jpeg" alt="">
+                                <div class="box">
+                                    <i class="fa fa-play mt-2"></i>
+                                </div>
+                                <div class="song-title">Rahein Na Rahein Hum - From “Thamma”</div>
+                                <div class="song-subtitle">Sachin-Jigar, Soumyadeep...</div>
+                            </div>
+                        </swiper-slide>
+                        <swiper-slide>
+                            <div class="swiper-slide" style="width: 160px;">
+                                <img src="./images/t15.jpeg" alt="">
+                                <div class="box">
+                                    <i class="fa fa-play mt-2"></i>
+                                </div>
+                                <div class="song-title">Rahein Na Rahein Hum - From “Thamma”</div>
+                                <div class="song-subtitle">Sachin-Jigar, Soumyadeep...</div>
+                            </div>
+                        </swiper-slide>
+                        <swiper-slide>
+                            <div class="swiper-slide" style="width: 160px;">
+                                <img src="./images/t16.jpeg" alt="">
+                                <div class="box">
+                                    <i class="fa fa-play mt-2"></i>
+                                </div>
+                                <div class="song-title">Rahein Na Rahein Hum - From “Thamma”</div>
+                                <div class="song-subtitle">Sachin-Jigar, Soumyadeep...</div>
+                            </div>
+                        </swiper-slide>
+                        <swiper-slide>
+                            <div class="swiper-slide" style="width: 160px;">
+                                <img src="./images/t10.jpeg" alt="">
+                                <div class="box">
+                                    <i class="fa fa-play mt-2"></i>
+                                </div>
+                                <div class="song-title">Rahein Na Rahein Hum - From “Thamma”</div>
+                                <div class="song-subtitle">Sachin-Jigar, Soumyadeep...</div>
+                            </div>
+                        </swiper-slide>
+                        <swiper-slide>
+                            <div class="swiper-slide" style="width: 160px;">
+                                <img src="./images/t3.jpeg" alt="">
+                                <div class="box">
+                                    <i class="fa fa-play mt-2"></i>
+                                </div>
+                                <div class="song-title">Rahein Na Rahein Hum - From “Thamma”</div>
+                                <div class="song-subtitle">Sachin-Jigar, Soumyadeep...</div>
+                            </div>
+                        </swiper-slide>
+                    </swiper-container>
+                    <!-- songs card end -->
+                    <!-- Popular albums and singles end -->
+
+
+                    <!-- footet start -->
+                    <div class="row mt-5" style="border-top: 2px solid gray;">
+                        <div class="col-sm-12 bg-dark text-light">
+                            <div class="row my-4 footer">
+                                <div class="col-sm-2">
+                                    <ul>
+                                        <li>
+                                            <p>Company</p>
+                                        </li>
+                                        <li><a href="#">About</a></li>
+                                        <li><a href="#">Jobs</a></li>
+                                        <li><a href="#">For the Record</a></li>
+                                    </ul>
+                                </div>
+                                <div class="col-sm-2">
+                                    <ul>
+                                        <li><p>Communities </p></li>
+                                        <li><a href="#">For Artists</a></li>
+                                        <li><a href="#">Developers</a></li>
+                                        <li><a href="#"> Advertising</a></li>
+                                        <li><a href="#"> Investors</a></li>
+                                        <li><a href="#">Vendors</a></li>
+                                    </ul>
+                                </div>
+                                <div class="col-sm-2">
+                                    <ul>
+                                        <li>
+                                            <p>Useful links </p>
+                                        </li>
+                                        <li><a href="#">Support</a></li>
+                                        <li><a href="#"> Free Mobile App</a></li>
+                                        <li><a href="#"> Popular by Country</a></li>
+                                        <li><a href="#">Import your music</a></li>
+                                    </ul>
+                                </div>
+                                <div class="col-sm-2">
+                                    <ul>
+                                        <li>
+                                            <p>Spotify Plans</p>
+                                        </li>
+                                        <li><a href="#"> Premium Individual</a></li>
+                                        <li><a href="#">Premium Duo</a></li>
+                                        <li><a href="#">Premium Family</a></li>
+                                        <li><a href="#">Premium Student</a></li>
+                                        <li><a href="#">Spotify Free</a></li>
+                                    </ul>
+                                </div>
+                                <div class="col-sm-4"></div>
+                            </div>
+                            <hr>
+                            <div class="row my-5">
+                                <div class="col-sm-12">
+                                    © 2025 Spotify AB Design & Developed by Piyush Pal
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- footet end -->
+                </div>
+
+
+            </div>
+            <!-- right part end -->
+
+
+        </div>
+        <!-- main part end -->
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-element-bundle.min.js"></script>
+
+    <script src="./js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
